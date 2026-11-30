@@ -1,1 +1,19 @@
 debug.log
+
+# Local dependencies and generated build files
+node_modules/
+.next/
+dist/
+out/
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Local secrets (keep example files available for documentation)
+.env
+.env.*
+!.env.example

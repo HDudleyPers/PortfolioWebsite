@@ -1,0 +1,11 @@
+/* Resume-only styles and print rules belong here. */
+.resume-page { --page-content-width: 52rem; }
+.resume-page .page-content { max-width: var(--page-content-width); }
+@media print {
+  .resume-page .site-header,
+  .resume-page .site-footer,
+  .resume-page .skip-link { display: none; }
+  .resume-page { background: white; color: black; }
+  .resume-page .container { width: 100%; }
+  .resume-page .page-main { padding: 0; }
+}

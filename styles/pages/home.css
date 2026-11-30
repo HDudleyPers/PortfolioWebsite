@@ -1,0 +1,3 @@
+/* Home-only styles. Prefix selectors with .home-page to avoid collisions. */
+.home-page { --page-content-width: var(--content-width); }
+.home-page .page-content { max-width: var(--page-content-width); }
