@@ -1,0 +1,3 @@
+/* Work-only styles and responsive overrides belong here. */
+.work-page { --page-content-width: 56rem; }
+.work-page .page-content { max-width: var(--page-content-width); }

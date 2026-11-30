@@ -1,3 +1,0 @@
-/* Experience-only styles and responsive overrides belong here. */
-.experience-page { --page-content-width: 56rem; }
-.experience-page .page-content { max-width: var(--page-content-width); }
